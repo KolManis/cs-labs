@@ -2,6 +2,12 @@
 
 [Сайт курса](https://pdos.csail.mit.edu/6.824/)
 
+## Конспекты
+
+- [Лекция 1 — Введение и MapReduce](notes/lecture-01-introduction.md)
+
+## Лабораторные
+
 - [ ] Lab 1 — MapReduce
 - [ ] Lab 2 — Key/Value Server
 - [ ] Lab 3 — Raft
